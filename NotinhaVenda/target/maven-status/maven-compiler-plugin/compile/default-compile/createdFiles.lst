@@ -1,0 +1,5 @@
+Main.class
+view\ReceiptPrinter.class
+model\Product.class
+model\Inventory.class
+model\Sale.class
